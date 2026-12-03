@@ -1,0 +1,12 @@
+{
+  "extraKnownMarketplaces": {
+    "heydamir": { "source": { "source": "github", "repo": "heydamir/unslop" } },
+    "astryx": { "source": { "source": "github", "repo": "meta/astryx" } },
+    "21st-dev": { "source": { "source": "github", "repo": "21st-dev/magic-mcp" } }
+  },
+  "enabledPlugins": {
+    "unslop@heydamir": true,
+    "astryx@astryx": true,
+    "21st@21st-dev": true
+  }
+}
